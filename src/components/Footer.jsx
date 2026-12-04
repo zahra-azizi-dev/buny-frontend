@@ -115,11 +115,7 @@ export default function Footer() {
           </Link>
 
           <div className="mt-6 space-y-3 text-sm leading-6 text-gray-600 md:text-base">
-            <p>
-              Your address line 1
-              <br />
-              Your address line 2
-            </p>
+            <p>new yourk central park</p>
             <p>Call us now: +98 000 000 0000</p>
             <p>Email: hello@buny.com</p>
           </div>
