@@ -1,36 +1,213 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🧸 Buny Shop
 
-## Getting Started
+### Kids Clothing & Baby Essentials E-commerce Website
 
-First, run the development server:
+Buny is a modern and playful e-commerce website designed for kids' clothing, baby essentials, and children's accessories.
+
+The project focuses on creating a pleasant and user-friendly shopping experience with a clean interface, playful visual elements, responsive layouts, and interactive shopping features.
+
+Built with **Next.js, React, Tailwind CSS, Zustand, and Supabase**, Buny combines a modern frontend architecture with a database-powered backend to deliver a functional online shopping experience.
+
+---
+
+## 🌐 Live Demo
+
+**Website:** [https://buny-frontend.vercel.app](https://buny-frontend.vercel.app)
+
+---
+
+## ✨ Features
+
+### 🛍️ Shopping Experience
+- Browse products across different categories.
+- View product details, images, prices, and available options.
+- Filter products by category and color.
+- Search for products.
+- View product information through Quick View.
+- Explore featured products and product collections.
+
+### 🛒 Shopping Cart
+- Add products to the shopping cart.
+- Select product colors and sizes.
+- Update product quantities.
+- Automatically calculate cart totals.
+- Apply shipping costs based on the order amount.
+- Persist cart data using Zustand.
+
+### ❤️ Wishlist
+- Add products to your wishlist.
+- Remove products from your wishlist.
+- Manage saved products in a dedicated wishlist page.
+
+### ⚖️ Product Comparison
+- Compare products using the comparison feature.
+
+### 🔐 Authentication
+- User registration.
+- User login and logout.
+- Authentication state management with Supabase.
+
+### 📝 Blog
+- Browse blog posts.
+- View individual blog articles.
+- Dynamic blog pages using post slugs.
+- Display post images and content.
+
+### 📱 Responsive Design
+- Responsive layouts for desktop, tablet, and mobile devices.
+- Mobile-friendly navigation.
+- Interactive menus and shopping components.
+
+### 🎨 User Interface
+- Clean and playful design inspired by children's stores.
+- Custom illustrations and decorative elements.
+- Product image galleries.
+- Interactive animations and transitions.
+- Custom header and footer.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework and application routing |
+| React | Building reusable UI components |
+| JavaScript | Application functionality |
+| Tailwind CSS | Styling and responsive layouts |
+| Zustand | Global state management |
+| Supabase | Database and authentication |
+| Cloudinary | Product and website image hosting |
+| Lucide React | Interface icons |
+| React Icons | Additional icon library |
+| Vercel | Deployment and hosting |
+
+---
+
+## 🗄️ Backend & Database
+
+Buny uses **Supabase** as its backend service.
+
+Supabase provides database functionality and authentication for the application.
+
+The database is organized into several related tables, including:
+
+- Products
+- Product Images
+- Product Colors
+- Product Sizes
+- Product Categories
+- Product Brands
+- Product Tags
+- Categories
+- Brands
+- Sizes
+- Tags
+- Orders
+- Order Items
+- Posts
+
+The database structure supports product management, category relationships, product variations, and blog content.
+
+---
+
+## 📂 Project Structure
+
+```text
+buny-shop/
+│
+├── public/
+│   └── icons/
+│
+├── src/
+│   ├── app/
+│   │   ├── checkout/
+│   │   ├── contact/
+│   │   ├── faq/
+│   │   ├── login/
+│   │   ├── order-success/
+│   │   ├── shop/
+│   │   ├── signup/
+│   │   └── wishlist/
+│   │
+│   ├── components/
+│   ├── context/
+│   ├── lib/
+│   └── store/
+│
+├── supabase/
+├── .env.local
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/zahra-azizi-dev/buny-frontend.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd buny-shop
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the root directory and add your Supabase credentials:
+
+```env
+
+```
+
+Replace the placeholder values with your own Supabase project credentials.
+
+**Important:** Never commit private API keys or service role keys to GitHub.
+
+### 5. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ☁️ Deployment
 
-## Learn More
+The frontend application is deployed on **Vercel** and connected to the GitHub repository.
 
-To learn more about Next.js, take a look at the following resources:
+Every new push to the main branch can trigger an automatic deployment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Live Website:** https://buny-frontend.vercel.app
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 👩‍💻 Developer
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Zahra Azizi**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Frontend Developer
+
+- GitHub: [zahra-azizi-dev](https://github.com/zahra-azizi-dev)
+
+---
+
+## 📄 License
+
+This project was developed for educational and portfolio purposes.
